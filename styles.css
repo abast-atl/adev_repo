@@ -14,9 +14,27 @@ body {
   background: linear-gradient(160deg, #f7f4ef 0%, #e8eef5 100%);
 }
 
+.banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #1e3a5f;
+  background: rgba(255, 255, 255, 0.72);
+  border-bottom: 1px solid rgba(30, 58, 95, 0.12);
+  backdrop-filter: blur(6px);
+}
+
 .page {
   text-align: center;
   padding: 2rem;
+  padding-top: 4.5rem;
 }
 
 h1 {
